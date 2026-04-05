@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Varalakshmi Doddi | Frontend Developer</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
+  <div class="container-fluid px-0" style="padding:0 9%">
+    <a class="navbar-brand" href="#home">
+      <i class='bx bx-code-alt me-2' style="color:var(--cyan)"></i>Portfolio
+    </a>
+
+    <!-- Hamburger / Collapse toggle -->
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible nav -->
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home"><i class='bx bx-home me-1'></i>Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"><i class='bx bx-user me-1'></i>About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><i class='bx bx-bar-chart me-1'></i>Skills</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class='bx bx-grid me-1'></i>More
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#services"><i class='bx bx-server me-2' style="color:var(--cyan)"></i>Services</a></li>
+            <li><a class="dropdown-item" href="#portfolio"><i class='bx bx-briefcase me-2' style="color:var(--cyan)"></i>Portfolio</a></li>
+            <li><a class="dropdown-item" href="#education"><i class='bx bx-book me-2' style="color:var(--cyan)"></i>Education</a></li>
+            <li><a class="dropdown-item" href="#gallery"><i class='bx bx-image me-2' style="color:var(--cyan)"></i>Gallery</a></li>
+            <li><a class="dropdown-item" href="#interactive"><i class='bx bx-toggle-left me-2' style="color:var(--cyan)"></i>FAQ</a></li>
+            <li><hr class="dropdown-divider border-secondary"></li>
+            <li><a class="dropdown-item" href="#contact"><i class='bx bx-envelope me-2' style="color:var(--cyan)"></i>Contact</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+          <a href="#contact" class="btn-cyan" style="font-size:1.4rem;padding:.7rem 2rem">
+            <i class='bx bx-send me-1'></i>Hire Me
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HOME
+     col-12 / col-md-6 / col-lg-7
+     order-2 order-md-1 / order-1 order-md-2
+     d-none d-md-flex (responsive utility)
+     img-fluid, g-5, gap-3
+══════════════════════════════════════ -->
+<section id="home">
+  <div class="container-fluid" style="padding:0 9%">
+
+    <!-- Alert — hidden on mobile, shown md+--> 
+    <div class="row mb-4 d-none d-md-flex">
+      <div class="col-12">
+        <div class="alert-banner">
+          <!--<i class='bx bx-info-circle' style="color:var(--cyan);font-size:2rem"></i>
+         <span>🎉 Open to <strong style="color:var(--cyan)">Frontend Developer</strong> roles — let's build something great!</span>
+          <button class="close-btn" id="alertClose">×</button>-->
+        </div>
+      </div>
+    </div>
+
+    <div class="row align-items-center g-5">
+      <!-- Text — order-2 on mobile, order-1 on md+ -->
+      <div class="col-12 col-md-6 col-lg-7 order-2 order-md-1 home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Varalakshmi Doddi</h1>
+        <h3>And I'm a <span style="color:var(--cyan)">Frontend Developer</span></h3>
+        <p>I am a Frontend Developer passionate about building responsive and user-friendly
+           web applications. I focus on writing clean, maintainable and efficient code.
+           My goal is to deliver high-quality digital experiences that add real value.</p>
+
+        <!-- Tech badges: d-none d-md-block responsive utility -->
+        <div class="d-none d-md-block mb-3">
+          <span class="tech-badge">HTML5</span>
+          <span class="tech-badge">CSS3</span>
+          <span class="tech-badge">JavaScript</span>
+          <span class="tech-badge">Bootstrap</span>
+          <span class="tech-badge">React</span>
+        </div>
+
+        <!-- Social icons with Tooltip -->
+        <div class="social-media mb-3">
+          <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Facebook">
+            <i class='bx bxl-facebook'></i>
+          </a>
+          <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Twitter">
+            <i class='bx bxl-twitter'></i>
+          </a>
+          <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="Instagram">
+            <i class='bx bxl-instagram-alt'></i>
+          </a>
+          <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="LinkedIn">
+            <i class='bx bxl-linkedin'></i>
+          </a>
+          <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="GitHub">
+            <i class='bx bxl-github'></i>
+          </a>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#" class="btn-cyan"><i class='bx bx-download me-2'></i>Download CV</a>
+          <button class="btn-outline-cyan" data-bs-toggle="modal" data-bs-target="#introModal">
+            <i class='bx bx-play-circle me-2'></i>About Me
+          </button>
+        </div>
+      </div>
+
+      <!-- Image — order-1 on mobile, order-2 on md+ -->
+      <div class="col-12 col-md-6 col-lg-5 order-1 order-md-2 text-center home-img">
+        <img src="images/img-02.png" alt="Varalakshmi Doddi" class="img-fluid">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT
+     offset-lg-1, nested grid
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="container-fluid" style="padding:0 9%">
+    <div class="row align-items-center g-5">
+
+      <div class="col-12 col-md-6 col-lg-5 text-center about-img">
+        <img src="images/img-01.png" alt="About Varalakshmi" class="img-fluid">
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-6 offset-lg-1 about-content">
+        <h2 class="heading" style="text-align:left;margin-bottom:1.5rem">About <span>Me</span></h2>
+        <h3 style="font-size:2.6rem;font-weight:700;color:var(--cyan);margin-bottom:1rem">Frontend Developer!</h3>
+        <p>I specialize in creating modern and scalable web interfaces. I transform ideas into functional
+           and visually appealing solutions. Committed to continuous learning and professional growth.
+           Professional Frontend Developer specializing in responsive, scalable, and performance-optimized
+           web applications that support business growth and enhance user engagement.</p>
+
+        <!-- Nested grid -->
+        <div class="row g-3 mb-4">
+          <div class="col-6 d-flex align-items-center gap-2">
+            <i class='bx bx-map' style="color:var(--cyan);font-size:2rem"></i>
+            <div>
+              <div style="font-size:1.3rem;color:#aaa">Location</div>
+              <div style="font-size:1.5rem;font-weight:600">India</div>
+            </div>
+          </div>
+          <div class="col-6 d-flex align-items-center gap-2">
+            <i class='bx bx-briefcase' style="color:var(--cyan);font-size:2rem"></i>
+            <div>
+              <div style="font-size:1.3rem;color:#aaa">Experience</div>
+              <div style="font-size:1.5rem;font-weight:600">Fresher</div>
+            </div>
+          </div>
+          <div class="col-6 d-flex align-items-center gap-2">
+            <i class='bx bx-code-curly' style="color:var(--cyan);font-size:2rem"></i>
+            <div>
+              <div style="font-size:1.3rem;color:#aaa">Speciality</div>
+              <div style="font-size:1.5rem;font-weight:600">Frontend Dev</div>
+            </div>
+          </div>
+          <div class="col-6 d-flex align-items-center gap-2">
+            <i class='bx bx-check-shield' style="color:var(--cyan);font-size:2rem"></i>
+            <div>
+              <div style="font-size:1.3rem;color:#aaa">Status</div>
+              <div style="font-size:1.5rem;font-weight:600;color:var(--cyan)">Available</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <span class="info-badge"><i class='bx bxl-html5 me-1'></i>HTML5</span>
+          <span class="info-badge"><i class='bx bxl-css3 me-1'></i>CSS3</span>
+          <span class="info-badge"><i class='bx bxl-javascript me-1'></i>JavaScript</span>
+          <span class="info-badge"><i class='bx bxl-bootstrap me-1'></i>Bootstrap</span>
+          <span class="info-badge"><i class='bx bxl-react me-1'></i>React</span>
+        </div>
+
+        <a href="#" class="btn-cyan"><i class='bx bx-book-reader me-2'></i>Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SKILLS
+     Progress bars + Tech Badges + List Group
+══════════════════════════════════════ -->
+<section id="skills">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading">My <span>Skills</span></h2>
+    <div class="row g-5">
+
+      <div class="col-12 col-md-6">
+        <h4 style="font-size:2rem;font-weight:700;margin-bottom:3rem;color:var(--cyan)">
+          <i class='bx bx-code me-2'></i>Technical Skills
+        </h4>
+        <div class="skill-bar-wrap">
+          <div class="d-flex justify-content-between">
+            <span class="label">HTML5</span><span class="pct">95%</span>
+          </div>
+          <div class="progress"><div class="progress-bar progress-bar-cyan" style="width:95%"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="d-flex justify-content-between">
+            <span class="label">CSS3 / Bootstrap</span><span class="pct">90%</span>
+          </div>
+          <div class="progress"><div class="progress-bar progress-bar-cyan" style="width:90%"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="d-flex justify-content-between">
+            <span class="label">JavaScript</span><span class="pct">80%</span>
+          </div>
+          <div class="progress"><div class="progress-bar progress-bar-cyan" style="width:80%"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="d-flex justify-content-between">
+            <span class="label">React.js</span><span class="pct">72%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar progress-bar-striped progress-bar-animated"
+                 style="width:72%;background:var(--cyan)"></div>
+          </div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="d-flex justify-content-between">
+            <span class="label">Git &amp; GitHub</span><span class="pct">78%</span>
+          </div>
+          <div class="progress"><div class="progress-bar progress-bar-cyan" style="width:78%"></div></div>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="d-flex justify-content-between">
+            <span class="label">Figma / UI Design</span><span class="pct">65%</span>
+          </div>
+          <div class="progress"><div class="progress-bar bg-info" style="width:65%"></div></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <h4 style="font-size:2rem;font-weight:700;margin-bottom:2rem;color:var(--cyan)">
+          <i class='bx bx-layer me-2'></i>Technologies
+        </h4>
+        <div class="mb-4">
+          <span class="tech-badge">HTML5</span><span class="tech-badge">CSS3</span>
+          <span class="tech-badge">JavaScript</span><span class="tech-badge">Bootstrap 5</span>
+          <span class="tech-badge">React.js</span><span class="tech-badge">Tailwind</span>
+          <span class="tech-badge">Git</span><span class="tech-badge">GitHub</span>
+          <span class="tech-badge">Figma</span><span class="tech-badge">VS Code</span>
+          <span class="tech-badge">Responsive Design</span><span class="tech-badge">REST APIs</span>
+        </div>
+
+        <h4 style="font-size:2rem;font-weight:700;margin-bottom:2rem;color:var(--cyan)">
+          <i class='bx bx-list-check me-2'></i>Soft Skills
+        </h4>
+        <ul class="list-group list-group-cyan">
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><i class='bx bx-bulb me-2' style="color:var(--cyan)"></i>Problem Solving</span>
+            <span class="lbadge">Expert</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><i class='bx bx-group me-2' style="color:var(--cyan)"></i>Team Collaboration</span>
+            <span class="lbadge">Advanced</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><i class='bx bx-time me-2' style="color:var(--cyan)"></i>Time Management</span>
+            <span class="lbadge">Advanced</span>
+          </li>
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <span><i class='bx bx-chat me-2' style="color:var(--cyan)"></i>Communication</span>
+            <span class="lbadge">Advanced</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SERVICES
+     col-12 / col-md-6 / col-lg-4
+══════════════════════════════════════ -->
+<section id="services">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading">Our <span>Services</span></h2>
+    <div class="services-container row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="services-box">
+          <i class='bx bx-code-alt'></i>
+          <h3>Web Development</h3>
+          <p>Building scalable and high-performing web applications using modern technologies with attention to usability and efficiency.</p>
+          <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.8rem 2.2rem">Read More</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="services-box">
+          <i class='bx bxs-paint'></i>
+          <h3>Graphic Design</h3>
+          <p>Creating visually stunning and brand-consistent designs using Figma and modern design principles for digital media.</p>
+          <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.8rem 2.2rem">Read More</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="services-box">
+          <i class='bx bx-bar-chart-alt'></i>
+          <h3>Digital Marketing</h3>
+          <p>Strategizing and executing digital marketing campaigns that drive engagement, conversions, and long-term growth.</p>
+          <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.8rem 2.2rem">Read More</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="services-box">
+          <i class='bx bx-mobile-alt'></i>
+          <h3>Responsive Design</h3>
+          <p>Crafting pixel-perfect, mobile-first interfaces that look and perform beautifully across all devices and screen sizes.</p>
+          <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.8rem 2.2rem">Read More</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="services-box">
+          <i class='bx bx-tachometer'></i>
+          <h3>Performance Optimization</h3>
+          <p>Auditing and optimizing websites for speed, SEO, and Core Web Vitals to maximize user retention and rankings.</p>
+          <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.8rem 2.2rem">Read More</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="services-box">
+          <i class='bx bx-support'></i>
+          <h3>Technical Support</h3>
+          <p>Providing ongoing maintenance, bug fixes, and feature updates to keep your web presence running smoothly.</p>
+          <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.8rem 2.2rem">Read More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     PORTFOLIO
+     col-12 / col-md-6 / col-lg-4
+     Hover overlay + Modal trigger
+══════════════════════════════════════ -->
+<section id="portfolio">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading">Latest <span>Project</span></h2>
+    <div class="portfolio-container row g-4">
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="portfolio-box">
+          <img src="images/project-01.png" alt="Project 1" class="img-fluid">
+          <div class="portfolio-layer">
+            <h4>Web Design</h4>
+            <p>Scalable web application built with modern frontend technologies.</p>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#projModal1"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="portfolio-box">
+          <img src="images/project-02.png" alt="Project 2" class="img-fluid">
+          <div class="portfolio-layer">
+            <h4>UI/UX Design</h4>
+            <p>Modern interface design with clean aesthetics and great UX.</p>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#projModal2"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="portfolio-box">
+          <img src="images/project-06.png" alt="Project 3" class="img-fluid">
+          <div class="portfolio-layer">
+            <h4>Responsive App</h4>
+            <p>Mobile-first responsive application with pixel-perfect design.</p>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#projModal1"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="portfolio-box">
+          <img src="images/project-04.png" alt="Project 4" class="img-fluid">
+          <div class="portfolio-layer">
+            <h4>Dashboard</h4>
+            <p>Interactive admin dashboard with real-time data visualization.</p>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#projModal2"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="portfolio-box">
+          <img src="images/project-05.png" alt="Project 5" class="img-fluid">
+          <div class="portfolio-layer">
+            <h4>E-Commerce</h4>
+            <p>Full-featured e-commerce frontend with cart and checkout flow.</p>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#projModal1"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="portfolio-box">
+          <img src="images/project-03.png" alt="Project 6" class="img-fluid">
+          <div class="portfolio-layer">
+            <h4>Landing Page</h4>
+            <p>High-conversion landing page with animated sections and CTAs.</p>
+            <a href="#" data-bs-toggle="modal" data-bs-target="#projModal2"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Project Modals -->
+<div class="modal fade" id="projModal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content modal-dark">
+      <div class="modal-header">
+        <h5 class="modal-title modal-title-cyan"><i class='bx bx-code-alt me-2'></i>Web Design Project</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="row g-4">
+          <div class="col-12 col-md-6">
+            <img src="images/project-01.png" alt="" class="img-fluid rounded" style="border:1px solid rgba(76,205,214,.2)">
+          </div>
+          <div class="col-12 col-md-6">
+            <h6 style="font-size:1.7rem;font-weight:700;margin-bottom:1.5rem">Project Details</h6>
+            <p style="font-size:1.5rem;color:#bbb;margin-bottom:2rem">A scalable, high-performing web application built using HTML5, CSS3, JavaScript, and React. Focused on usability, efficiency, and visual appeal.</p>
+            <span class="tech-badge">HTML5</span><span class="tech-badge">CSS3</span>
+            <span class="tech-badge">JavaScript</span><span class="tech-badge">React</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline-cyan" data-bs-dismiss="modal">Close</button>
+        <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.7rem 2rem"><i class='bx bx-link-external me-2'></i>View Live</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="projModal2" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-dark">
+      <div class="modal-header">
+        <h5 class="modal-title modal-title-cyan"><i class='bx bxs-paint me-2'></i>UI/UX Design Project</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <img src="images/project-02.png" alt="" class="img-fluid rounded mb-3">
+        <p style="font-size:1.5rem;color:#bbb">Modern UI/UX design with clean aesthetics, intuitive navigation, and a focus on user engagement and conversion optimization.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline-cyan" data-bs-dismiss="modal">Close</button>
+        <a href="#" class="btn-cyan" style="font-size:1.4rem;padding:.7rem 2rem"><i class='bx bx-link-external me-2'></i>View Live</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     EDUCATION / EXPERIENCE
+     Responsive Table + List Group
+══════════════════════════════════════ -->
+<section id="education">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading">Education &amp; <span>Experience</span></h2>
+    <div class="row g-5">
+
+      <div class="col-12 col-lg-7">
+        <h4 style="font-size:2rem;font-weight:700;color:var(--cyan);margin-bottom:2.5rem">
+          <i class='bx bx-book-bookmark me-2'></i>Education
+        </h4>
+        <div class="table-responsive">
+          <table class="table-dark-custom">
+            <thead>
+              <tr>
+                <th><i class='bx bx-graduation me-2'></i>Qualification</th>
+                <th><i class='bx bx-building me-2'></i>Institution</th>
+                <th><i class='bx bx-calendar me-2'></i>Year</th>
+                <th>Grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>B.Tech (CSE)</strong></td>
+                <td>RGUKT-Nuzvid</td>
+                <td>2021–2025</td>
+                <td><span class="grade">8.5 CGPA</span></td>
+              </tr>
+              <tr>
+                <td><strong>Intermediate (MPC)</strong></td>
+                <td>Narayana Junior College</td>
+                <td>2019–2021</td>
+                <td><span class="grade">96%</span></td>
+              </tr>
+              <tr>
+                <td><strong>SSC</strong></td>
+                <td>Govt. High School</td>
+                <td>2018–2019</td>
+                <td><span class="grade">95%</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <h4 style="font-size:2rem;font-weight:700;color:var(--cyan);margin-bottom:2.5rem">
+          <i class='bx bx-award me-2'></i>Certifications
+        </h4>
+        <ul class="list-group list-group-cyan">
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <i class='bx bxl-html5' style="color:var(--cyan);font-size:2.4rem"></i>
+            <div>
+              <div style="font-weight:700">HTML5 &amp; CSS3 Fundamentals</div>
+              <div style="font-size:1.3rem;color:#aaa">Udemy · 2023</div>
+            </div>
+          </li>
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <i class='bx bxl-javascript' style="color:var(--cyan);font-size:2.4rem"></i>
+            <div>
+              <div style="font-weight:700">JavaScript – The Complete Guide</div>
+              <div style="font-size:1.3rem;color:#aaa">Udemy · 2023</div>
+            </div>
+          </li>
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <i class='bx bxl-react' style="color:var(--cyan);font-size:2.4rem"></i>
+            <div>
+              <div style="font-weight:700">React.js Fundamentals</div>
+              <div style="font-size:1.3rem;color:#aaa">Coursera · 2024</div>
+            </div>
+          </li>
+          <li class="list-group-item d-flex align-items-center gap-3">
+            <i class='bx bxl-bootstrap' style="color:var(--cyan);font-size:2.4rem"></i>
+            <div>
+              <div style="font-weight:700">Bootstrap 5 – Responsive Design</div>
+              <div style="font-size:1.3rem;color:#aaa">freeCodeCamp · 2024</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     GALLERY — Carousel + Thumbnails
+══════════════════════════════════════ -->
+<section id="gallery">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading">Project <span>Gallery</span></h2>
+
+    <div id="galleryCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="5"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="carousel-slide"><img src="images/project-01.png" alt="Project 1"></div>
+          <div class="carousel-caption d-none d-md-block carousel-caption-custom">
+            <h5>Web Design Project</h5><p>Scalable web application with modern technologies</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-slide"><img src="images/project-02.png" alt="Project 2"></div>
+          <div class="carousel-caption d-none d-md-block carousel-caption-custom">
+            <h5>UI/UX Design</h5><p>Clean and modern user interface design</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-slide"><img src="images/project-03.png" alt="Project 3"></div>
+          <div class="carousel-caption d-none d-md-block carousel-caption-custom">
+            <h5>Landing Page</h5><p>High-conversion landing page design</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-slide"><img src="images/project-04.png" alt="Project 4"></div>
+          <div class="carousel-caption d-none d-md-block carousel-caption-custom">
+            <h5>Dashboard</h5><p>Admin dashboard with data visualization</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-slide"><img src="images/project-05.png" alt="Project 5"></div>
+          <div class="carousel-caption d-none d-md-block carousel-caption-custom">
+            <h5>E-Commerce</h5><p>Full-featured online store frontend</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="carousel-slide"><img src="images/project-06.jpg" alt="Project 6"></div>
+          <div class="carousel-caption d-none d-md-block carousel-caption-custom">
+            <h5>Responsive App</h5><p>Mobile-first responsive web application</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- Thumbnail row — click to jump to slide -->
+    <div class="row g-3 mt-4">
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/project-01.png" alt="" class="img-fluid rounded thumb-img" data-index="0">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/project-02.png" alt="" class="img-fluid rounded thumb-img" data-index="1">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/project-03.png" alt="" class="img-fluid rounded thumb-img" data-index="2">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/project-04.png" alt="" class="img-fluid rounded thumb-img" data-index="3">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/project-05.png" alt="" class="img-fluid rounded thumb-img" data-index="4">
+      </div>
+      <div class="col-6 col-md-4 col-lg-2">
+        <img src="images/project-06.jpg" alt="" class="img-fluid rounded thumb-img" data-index="5">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     INTERACTIVE — Accordion + Collapse + Tooltip + Popover
+══════════════════════════════════════ -->
+<section id="interactive">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading"><span>FAQ</span> &amp; Info</h2>
+    <div class="row g-5">
+
+      <div class="col-12 col-lg-7">
+        <div class="accordion" id="faqAcc">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                <i class='bx bx-question-mark me-3' style="color:var(--cyan);font-size:2rem"></i>What services do you offer?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+              <div class="accordion-body">I offer Frontend Web Development, UI/UX Design, Responsive Design, and Performance Optimization. I specialize in building clean, efficient, and visually appealing web applications.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                <i class='bx bx-question-mark me-3' style="color:var(--cyan);font-size:2rem"></i>What technologies do you use?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">My core stack includes HTML5, CSS3, JavaScript (ES6+), Bootstrap 5, React.js, and Tailwind CSS. I also use Git/GitHub for version control and Figma for design.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                <i class='bx bx-question-mark me-3' style="color:var(--cyan);font-size:2rem"></i>Are you available for freelance?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">Yes! I'm currently available for freelance and full-time remote opportunities. Passionate about working on impactful projects and learning from experienced teams.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                <i class='bx bx-question-mark me-3' style="color:var(--cyan);font-size:2rem"></i>How do I contact you?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">You can reach me via the contact form below, or directly through LinkedIn, GitHub, or email. I typically respond within 24 hours.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <h4 style="font-size:2rem;font-weight:700;color:var(--cyan);margin-bottom:2rem">
+          <i class='bx bx-info-circle me-2'></i>Quick Info
+        </h4>
+        <div class="mb-3">
+          <button class="btn-outline-cyan collapse-btn" data-bs-toggle="collapse" data-bs-target="#colAvail">
+            <span><i class='bx bx-calendar-check me-2'></i>Availability Status</span>
+            <i class='bx bx-chevron-down'></i>
+          </button>
+          <div class="collapse" id="colAvail">
+            <div class="collapse-panel">
+              <p style="margin-bottom:.5rem">✅ Available for Internship</p>
+              <p style="margin-bottom:.5rem">✅ Open to Full-Time Roles</p>
+              <p style="margin-bottom:0">✅ Remote / Hybrid OK</p>
+            </div>
+          </div>
+        </div>
+        <div class="mb-4">
+          <button class="btn-outline-cyan collapse-btn" data-bs-toggle="collapse" data-bs-target="#colStack">
+            <span><i class='bx bx-layer me-2'></i>Preferred Stack</span>
+            <i class='bx bx-chevron-down'></i>
+          </button>
+          <div class="collapse" id="colStack">
+            <div class="collapse-panel">React + TypeScript · Bootstrap 5 · Node.js · Git</div>
+          </div>
+        </div>
+
+        <h5 style="font-size:1.8rem;font-weight:600;margin-bottom:1.5rem">
+          <i class='bx bx-mouse me-2' style="color:var(--cyan)"></i>Hover &amp; Click Me!
+        </h5>
+        <div class="d-flex flex-wrap gap-3">
+          <button class="btn-outline-cyan" data-bs-toggle="tooltip" data-bs-placement="top"
+                  title="3+ years building with HTML &amp; CSS!"
+                  style="font-size:1.3rem;padding:.6rem 1.4rem;border-radius:2rem">
+            <i class='bx bxl-html5 me-1'></i>HTML Expert
+          </button>
+          <button class="btn-outline-cyan" data-bs-toggle="tooltip" data-bs-placement="top"
+                  title="Responsive design with Bootstrap 5"
+                  style="font-size:1.3rem;padding:.6rem 1.4rem;border-radius:2rem">
+            <i class='bx bxl-bootstrap me-1'></i>Bootstrap
+          </button>
+          <button class="btn-cyan" data-bs-toggle="popover"
+                  data-bs-title="Open Source Enthusiast"
+                  data-bs-content="I contribute to open source projects on GitHub and love building tools for the community!"
+                  data-bs-trigger="click"
+                  style="font-size:1.3rem;padding:.6rem 1.4rem;border-radius:2rem">
+            <i class='bx bxl-github me-1'></i>GitHub
+          </button>
+          <button class="btn-cyan" id="jqModalBtn"
+                  style="font-size:1.3rem;padding:.6rem 1.4rem;border-radius:2rem">
+            <i class='bx bx-magic-wand me-1'></i>jQuery Demo
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- jQuery Demo Modal -->
+<div class="modal fade" id="jqModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-dark">
+      <div class="modal-header" style="background:var(--cyan)">
+        <h5 class="modal-title" style="font-size:2rem;font-weight:700;color:var(--bg)">
+          <i class='bx bx-magic-wand me-2'></i>jQuery Powered Modal!
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <p style="font-size:1.6rem;color:#bbb">
+          This modal was opened dynamically using <strong style="color:var(--cyan)">jQuery's click event</strong>
+          — demonstrating seamless Bootstrap + jQuery integration.
+        </p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline-cyan" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     CONTACT — All form input types
+══════════════════════════════════════ -->
+<section id="contact">
+  <div class="container-fluid" style="padding:0 9%">
+    <h2 class="heading">Contact <span>Me!</span></h2>
+    <div class="row g-5">
+
+      <div class="col-12 col-md-5 col-lg-4">
+        <h4 style="font-size:2rem;font-weight:700;color:var(--cyan);margin-bottom:2.5rem">Get In Touch</h4>
+        <div class="d-flex align-items-start gap-3 mb-4">
+          <i class='bx bx-envelope' style="color:var(--cyan);font-size:2.4rem;margin-top:.2rem"></i>
+          <div><div style="font-weight:700;font-size:1.6rem">Email</div><div style="color:#bbb;font-size:1.5rem">varalakshmi@email.com</div></div>
+        </div>
+        <div class="d-flex align-items-start gap-3 mb-4">
+          <i class='bx bx-phone' style="color:var(--cyan);font-size:2.4rem;margin-top:.2rem"></i>
+          <div><div style="font-weight:700;font-size:1.6rem">Phone</div><div style="color:#bbb;font-size:1.5rem">+91 98765 43210</div></div>
+        </div>
+        <div class="d-flex align-items-start gap-3 mb-5">
+          <i class='bx bx-map' style="color:var(--cyan);font-size:2.4rem;margin-top:.2rem"></i>
+          <div><div style="font-weight:700;font-size:1.6rem">Location</div><div style="color:#bbb;font-size:1.5rem">Andhra Pradesh, India</div></div>
+        </div>
+        <h5 style="font-size:1.7rem;font-weight:700;margin-bottom:1.5rem">Follow Me</h5>
+        <div class="social-media">
+          <a href="#"><i class='bx bxl-facebook'></i></a>
+          <a href="#"><i class='bx bxl-twitter'></i></a>
+          <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-7 col-lg-8">
+        <form id="contactForm" novalidate>
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-sm-6">
+              <label class="form-label-custom"><i class='bx bx-user me-2' style="color:var(--cyan)"></i>Full Name *</label>
+              <div class="input-group-icon">
+                <i class='bx bx-user icon'></i>
+                <input type="text" id="nameInput" placeholder="Full Name" required>
+              </div>
+              <div class="invalid-msg" id="nameErr">Please enter your full name.</div>
+            </div>
+            <div class="col-12 col-sm-6">
+              <label class="form-label-custom"><i class='bx bx-envelope me-2' style="color:var(--cyan)"></i>Email Address *</label>
+              <div class="input-group-icon">
+                <i class='bx bx-envelope icon'></i>
+                <input type="email" id="emailInput" placeholder="Email Address" required>
+              </div>
+              <div class="invalid-msg" id="emailErr">Please enter a valid email.</div>
+            </div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-sm-6">
+              <label class="form-label-custom"><i class='bx bx-phone me-2' style="color:var(--cyan)"></i>Mobile Number</label>
+              <div class="input-group-icon">
+                <i class='bx bx-phone icon'></i>
+                <input type="number" placeholder="Mobile Number">
+              </div>
+            </div>
+            <div class="col-12 col-sm-6">
+              <label class="form-label-custom"><i class='bx bx-edit me-2' style="color:var(--cyan)"></i>Email Subject *</label>
+              <input type="text" id="subjectInput" placeholder="Email Subject" required>
+              <div class="invalid-msg" id="subjectErr">Please enter a subject.</div>
+            </div>
+          </div>
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-sm-6">
+              <label class="form-label-custom"><i class='bx bx-lock me-2' style="color:var(--cyan)"></i>Portal Password (optional)</label>
+              <input type="password" placeholder="Client portal access">
+            </div>
+            <div class="col-12 col-sm-6">
+              <label class="form-label-custom"><i class='bx bx-briefcase me-2' style="color:var(--cyan)"></i>Project Type</label>
+              <select>
+                <option value="">Select type...</option>
+                <option>Frontend Development</option>
+                <option>UI/UX Design</option>
+                <option>Consultation</option>
+                <option>Internship / Job</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-custom"><i class='bx bx-rupee me-2' style="color:var(--cyan)"></i>Budget Range</label>
+            <div class="d-flex flex-wrap gap-4">
+              <label class="form-check-custom"><input type="radio" name="budget" value="small" checked><span>₹10K–₹30K</span></label>
+              <label class="form-check-custom"><input type="radio" name="budget" value="mid"><span>₹30K–₹80K</span></label>
+              <label class="form-check-custom"><input type="radio" name="budget" value="large"><span>₹80K+</span></label>
+              <label class="form-check-custom"><input type="radio" name="budget" value="discuss"><span>Let's Discuss</span></label>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-custom"><i class='bx bx-list-check me-2' style="color:var(--cyan)"></i>Services Needed</label>
+            <div class="d-flex flex-wrap gap-4">
+              <label class="form-check-custom"><input type="checkbox" checked><span>Frontend Dev</span></label>
+              <label class="form-check-custom"><input type="checkbox"><span>UI Design</span></label>
+              <label class="form-check-custom"><input type="checkbox"><span>Responsive Layout</span></label>
+              <label class="form-check-custom"><input type="checkbox"><span>Performance</span></label>
+              <label class="form-check-custom"><input type="checkbox"><span>Maintenance</span></label>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-custom"><i class='bx bx-message-detail me-2' style="color:var(--cyan)"></i>Your Message *</label>
+            <textarea id="msgInput" rows="6" placeholder="Your Message" required></textarea>
+            <div class="invalid-msg" id="msgErr">Please write your message.</div>
+          </div>
+          <div class="d-flex gap-3 align-items-center flex-wrap">
+            <button type="submit" class="btn-cyan"><i class='bx bx-send me-2'></i>Send Message</button>
+            <button type="button" id="clearBtn" class="btn-outline-cyan"><i class='bx bx-x me-2'></i>Clear</button>
+          </div>
+          <div class="alert-cyan" id="successAlert">
+            <i class='bx bx-check-circle me-2'></i>Message sent successfully! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Intro Modal -->
+<div class="modal fade" id="introModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content modal-dark">
+      <div class="modal-header">
+        <h5 class="modal-title modal-title-cyan"><i class='bx bx-user-circle me-2'></i>About Varalakshmi</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-12 col-md-5 text-center">
+            <img src="images/img-01.png" alt="Varalakshmi" class="img-fluid rounded-circle"
+                 style="max-width:220px;border:3px solid var(--cyan);box-shadow:0 0 2rem rgba(76,205,214,.3)">
+          </div>
+          <div class="col-12 col-md-7">
+            <h4 style="font-size:2rem;font-weight:700;margin-bottom:1rem">Varalakshmi Doddi</h4>
+            <p style="font-size:1.6rem;font-weight:600;color:var(--cyan);margin-bottom:1.5rem">Frontend Developer</p>
+            <p style="font-size:1.5rem;color:#bbb;line-height:1.8">Passionate about crafting beautiful, responsive, and user-friendly web experiences. I specialize in translating ideas into clean, efficient, and scalable frontend code.</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline-cyan" data-bs-dismiss="modal">Close</button>
+        <a href="#contact" class="btn-cyan" data-bs-dismiss="modal"><i class='bx bx-envelope me-2'></i>Contact Me</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="footer-text">
+    <p>Copyright &copy; 2026 by <span style="color:var(--cyan)">Varalakshmi Doddi</span> | All Rights Reserved.</p>
+  </div>
+  <div class="footer-top">
+    <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+  </div>
+</footer>
+
+<button id="backToTop" title="Back to top">
+  <i class='bx bx-up-arrow-alt'></i>
+</button>
+
+
+<!-- ══════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
